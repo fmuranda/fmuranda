@@ -1,6 +1,6 @@
 # Hi there 👋 I’m Freedom Muranda
 
-🌍 **Climate Scientist | Sustainability and ESG Strategy Leader | Climate Risk and Carbon Specialist**  
+🌍 **Climate Scientist | ESG | Machine Learning Scientist | Environment Health and Safety |**  
 
 I am a results-driven Climate Scientist and Certified Sustainability Professional with 5+ years of experience in **Sustainability, ESG strategy, and climate risk analysis** across multi-sector organisations. I currently serve as **Group Sustainability Officer at Econet Wireless Zimbabwe**, supporting telecoms, fintech, edutech, mobility, and renewable energy businesses.  
 
